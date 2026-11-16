@@ -2,7 +2,8 @@
 title: "Does Employer-Based Immigration Enforcement Reduce the Undocumented Immigrant Population? Re-examining the Effects of LAWA"
 date: 2026-05-12
 status: working
-weight: 40
+note: "Revise and resubmit, Journal of Applied Econometrics"
+weight: 7
 coauthors:
   - name: Samyam Shrestha
     url: https://shsamyam.org
