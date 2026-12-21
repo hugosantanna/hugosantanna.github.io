@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research: Hagia Sophia, central bay of the south aisle, about AD 1150</title>
+<style>
+:root{--bg:#faf8f3;--fg:#22201c;--muted:#6a655c;--line:#d9d3c5;--card:#fff;--link:#7a3b12;--known:#1f6f43;--likely:#8a6100;--conj:#a23a2a;--head:#f0ebdf}
+@media (prefers-color-scheme:dark){:root{--bg:#191816;--fg:#e9e4d8;--muted:#a59f92;--line:#3b382f;--card:#22211d;--link:#e2a66f;--known:#6fcf97;--likely:#e6c15a;--conj:#f08a78;--head:#2b2a25}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:1080px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 6px}
+h2{font-size:1.35rem;margin:44px 0 10px;padding-top:14px;border-top:2px solid var(--line)}
+h3{font-size:1.08rem;margin:24px 0 8px}
+p,li{max-width:78ch}
+a{color:var(--link)}
+.sub{color:var(--muted);margin:0 0 18px}
+nav{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 20px;margin:20px 0}
+nav ol{margin:6px 0 0;padding-left:22px;columns:2;column-gap:36px}
+@media (max-width:700px){nav ol{columns:1}}
+.wrap{overflow-x:auto;margin:12px 0 18px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font:14.5px/1.45 "Segoe UI",system-ui,sans-serif}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--head);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.k,.l,.c{font:700 11.5px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.04em;padding:3px 6px;border-radius:4px;border:1px solid currentColor;white-space:nowrap}
+.k{color:var(--known)}.l{color:var(--likely)}.c{color:var(--conj)}
+.note{background:var(--card);border-left:4px solid var(--likely);padding:10px 14px;margin:14px 0;border-radius:0 8px 8px 0}
+.warn{border-left-color:var(--conj)}
+code{font:13.5px Consolas,monospace;background:var(--head);padding:1px 4px;border-radius:3px}
+small{color:var(--muted)}
+</style>
+</head>
+<body><p style="font:14px/1.4 system-ui,sans-serif;margin:0;padding:12px 20px;background:#122224"><a style="color:#dcb766" href="../research.html#papers">&larr; Constantinople 1150 &middot; Research</a></p>
+<main>
+<h1>Hagia Sophia: the central bay of the south aisle at ground level, about AD 1150</h1>
+<p class="sub">Research notes for a procedural Blender build. Compiled 17 December 2026. Every row carries a confidence mark and a source link.</p>
+
+<div class="note">
+<p><strong>How to read the marks.</strong>
+<span class="k">KNOWN</span> means a source I actually read states it.
+<span class="l">LIKELY</span> means a reasonable inference from sourced facts, or a fact I know from the standard literature but could not open online.
+<span class="c">CONJECTURE</span> means a working guess so the modeller is not blocked; replace it when better data arrives.</p>
+<p><strong>Units.</strong> The main measured source is Lethaby and Swainson (1894). Their chapter that summarises Salzenberg's survey uses <em>Prussian feet</em> (1 Prussian foot = 0.3139 m; they state 100 Prussian = 103 English feet). Their own chapters use English feet (0.3048 m). All conversions to metres below are mine.</p>
+</div>
+
+<nav>
+<strong>Contents</strong>
+<ol>
+<li><a href="#s0">What I could not verify</a></li>
+<li><a href="#s1">Geometry of the bay</a></li>
+<li><a href="#s2">Marble revetment of the walls</a></li>
+<li><a href="#s3">Floor</a></li>
+<li><a href="#s4">Columns, capitals, collars, bases</a></li>
+<li><a href="#s5">Vault mosaic</a></li>
+<li><a href="#s6">Wear after six centuries</a></li>
+<li><a href="#s7">Furnishings and life in 1150</a></li>
+<li><a href="#s8">Free textures (CC0)</a></li>
+<li><a href="#s9">Free placeholder models</a></li>
+<li><a href="#s10">Suggested build parameters</a></li>
+<li><a href="#s11">Sources</a></li>
+</ol>
+</nav>
+
+<h2 id="s0">1. What I could not verify (read this first)</h2>
+<ul>
+<li><strong>The clear width of the aisle</strong> (nave colonnade to outer wall). No source I could open gives it. The figure in section 2 is derived by subtraction and is a guess.</li>
+<li><strong>The exact plan position of the four aisle columns</strong> and which way the 9.26 m arches run. The written sources agree there are four columns, two domed vault compartments and a barrel vault between them, but I could not open a measured plan. Trace Salzenberg's plan (his plates are cited by Lethaby) or the Van Nice survey before finalising.</li>
+<li><strong>The number, size and sill height of the windows in the outer wall of this bay.</strong> Only the window construction (marble posts, pierced lattices, small glass panes) is sourced.</li>
+<li><strong>Mainstone's book and Mango and Hawkins's mosaic reports</strong> were not available online. Nothing here is quoted from them.</li>
+<li><strong>Tessera setting angle.</strong> The often-repeated 30 degree tilt is documented by Lethaby for Parenzo (Poreč), not for Hagia Sophia. Whittemore records tilted gold tesserae in the narthex lunettes of Hagia Sophia but I found no measured angle for the aisle vaults.</li>
+<li><strong>The exact place of the emperor's enclosure (metatorion).</strong> Paul the Silentiary puts a walled imperial space in the south aisle. The usual scholarly placing at the east end of that aisle could not be checked against a source I could open.</li>
+<li><strong>Texture colours.</strong> I matched texture sets to marbles using the catalogue tags (for example "green, dark"), not by looking at the images. Check each by eye.</li>
+<li>The enthusiast site pallasweb.com was unreachable; facts from it come from search snippets only and are marked accordingly.</li>
+</ul>
+
+<h2 id="s1">2. Geometry of the bay</h2>
+<p>Each side aisle has three divisions. The central division lies between the two great piers that carry the dome on that side. It is separated from the nave by four tall green columns, and its vault rests on four shorter columns standing inside the aisle.</p>
+<div class="wrap"><table>
+<tr><th>Item</th><th>Value</th><th>Mark</th><th>Source and comment</th></tr>
+<tr><td>Length of the central bay (east to west)</td><td>about 21.9 m (72 English ft between the great piers)</td><td><span class="k">KNOWN</span></td><td><a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson, ch. X</a>: the north and south piers are "seventy-two feet apart".</td></tr>
+<tr><td>Width of each great pier (along the nave)</td><td>about 4.8 m (15 ft 8 in)</td><td><span class="k">KNOWN</span></td><td><a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson, ch. X</a>.</td></tr>
+<tr><td>Clear width of the aisle (nave colonnade to outer wall)</td><td>about 16 to 18 m</td><td><span class="c">CONJECTURE</span></td><td>Derived: interior breadth 224 English ft = 68.3 m (<a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby, ch. VIII</a>) minus a nave of about 31 to 32.6 m (<a href="https://en.wikipedia.org/wiki/Hagia_Sophia">Wikipedia</a>), halved, less colonnade thickness. Not stated by any source I read.</td></tr>
+<tr><td>Nave-side support</td><td>4 monolithic green columns (5 arches) between the great piers; whole column about 10.5 m tall</td><td><span class="k">KNOWN</span></td><td>Procopius: "four columns in the space between each pair" of piers; Salzenberg heights, both in <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a>. See section 5.</td></tr>
+<tr><td>Columns inside the aisle</td><td>4 free-standing columns of the same green stone, "standing two facing two", shorter than the nave columns</td><td><span class="k">KNOWN</span></td><td><a href="https://projects.mcah.columbia.edu/medieval-architecture/htm/or/ma_or_gloss_essay_paul.htm">Paul the Silentiary (AD 563)</a>; Lethaby ch. VIII: "The vault of each division of the aisles is supported on four columns."</td></tr>
+<tr><td>Height of the aisle columns</td><td>about 7.7 m (24 ft 7 in Prussian)</td><td><span class="k">KNOWN</span></td><td>Salzenberg in <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a>. Probably the whole column with base and capital, but the text does not say.</td></tr>
+<tr><td>Span of the large aisle arches</td><td>about 9.26 m column to column (29.5 Prussian ft)</td><td><span class="k">KNOWN</span></td><td>Salzenberg in <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a>. The direction of these arches is not stated in the passages I read.</td></tr>
+<tr><td>Vault type</td><td>Two very flat domical vaults (a cross between a groin vault and a shallow dome, with blunt creases at the diagonals) separated by a short barrel vault. A further barrel vault runs next to the windows.</td><td><span class="k">KNOWN</span></td><td>Salzenberg in <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a>, and Lethaby ch. X and footnote 378. Bricks are laid in horizontal rings; no timber formwork was needed.</td></tr>
+<tr><td>Fit check for the bay length</td><td>9.26 m + about 3.4 m + 9.26 m = 21.9 m</td><td><span class="l">LIKELY</span></td><td>My arithmetic. Two domed compartments and a barrel vault of about 3.4 m fill the 21.9 m bay almost exactly, which suggests the 9.26 m arches define the two domed compartments and the four columns stand around the middle strip.</td></tr>
+<tr><td>Vault between the nave colonnade and the aisle columns</td><td>A tall "stilted quadrant" (a quarter-circle vault raised on vertical walls), rising into shadow because the nave columns are about 2.8 m taller than the aisle columns</td><td><span class="k">KNOWN</span></td><td><a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a> (Salzenberg chapter and ch. X).</td></tr>
+<tr><td>Height of the vault crown</td><td>about 12.3 to 12.6 m</td><td><span class="l">LIKELY</span></td><td>Derived: springing at the top of a 7.7 m column plus a semicircular rise of 4.63 m gives about 12.4 m. The gallery floor above is at about 13.4 m (44 English ft, Lethaby ch. X), leaving about 1 m for vault and paving.</td></tr>
+<tr><td>Iron tie bars</td><td>Iron bars about 0.10 m thick (4 Prussian in) cross the arches at their springing, running from the outer wall to the nave columns and gripping them. A vertical "king rod" hangs from the vault to hold the long bar up.</td><td><span class="k">KNOWN</span></td><td><a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a> (Salzenberg chapter; ch. X, figure 45). Lethaby argues the iron ties are original 6th-century work.</td></tr>
+<tr><td>Wooden beams</td><td>Some openings have timber beams carved on the sides and underside; Lethaby reads them as struts (props) rather than ties. A later Byzantine text says wooden ties were used "on the sides of the church".</td><td><span class="k">KNOWN</span></td><td><a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson, ch. VII and X</a>. Whether this particular bay had timber as well as iron is not stated: use iron as the default.</td></tr>
+<tr><td>Outer wall thickness</td><td>about 1.10 m (3.5 Prussian ft)</td><td><span class="k">KNOWN</span></td><td>Salzenberg in <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a>.</td></tr>
+<tr><td>Windows: construction</td><td>Round-headed openings divided by marble posts (mullions). Between the posts, pierced marble lattices hold small glass panes. The lower part is closed by solid marble slabs about 0.08 m thick, some carved with a cross in a circle or a fish in a lozenge.</td><td><span class="k">KNOWN</span></td><td><a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson, ch. XI</a> and the Salzenberg chapter.</td></tr>
+<tr><td>Windows: pane size</td><td>Lattice openings about 0.18 to 0.21 m high with marble bars about 0.09 m wide (Salzenberg). A 1676 visitor gives panes of about 0.25 by 0.30 to 0.36 m.</td><td><span class="k">KNOWN</span></td><td><a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a>. The two figures disagree; either is defensible. Glass was thin (about 1.6 mm).</td></tr>
+<tr><td>Windows: number and position in this bay</td><td>One large mullioned window under each of the two domed compartments, sill above the marble panelling (roughly 5 m up)</td><td><span class="c">CONJECTURE</span></td><td>Not sourced. Check against photographs in <a href="https://commons.wikimedia.org/wiki/Category:Aisles_of_Hagia_Sophia">Wikimedia Commons, Aisles of Hagia Sophia</a>. Paul the Silentiary notes that the south side has "empty spaces like a colonnade" and chamber-like recesses where the north side has twin windows, so the south wall is not a mirror of the north.</td></tr>
+</table></div>
+
+<h2 id="s2">3. Marble revetment of the walls</h2>
+<p>Revetment means a thin skin of sawn marble slabs fixed over the brick wall. Lethaby gives one sequence specifically for the aisles; Salzenberg gives measured heights for the nave and says "the aisles are lined with marbles similarly arranged". Combine the two.</p>
+<h3>Banding from the floor upward</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>Band</th><th>Marble</th><th>Height</th><th>Mark</th><th>Source</th></tr>
+<tr><td>1</td><td>Moulded skirting</td><td>White Proconnesian (white to grey marble from the Marmara islands)</td><td>about 0.2 to 0.3 m</td><td><span class="k">KNOWN</span> band, <span class="c">CONJECTURE</span> height</td><td><a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson, ch. XI</a></td></tr>
+<tr><td>2</td><td>Dado band</td><td>Streaked Proconnesian (white with blue-grey stripes)</td><td>0.99 m (3 ft 3 in)</td><td><span class="k">KNOWN</span></td><td>same</td></tr>
+<tr><td>3</td><td>Green band</td><td>Verde antico (dark green Thessalian breccia with pale and black fragments)</td><td>0.61 m (2 ft)</td><td><span class="k">KNOWN</span></td><td>same</td></tr>
+<tr><td>4</td><td>Main tier of tall upright slabs</td><td>Alternating verde antico and Synnadan marble (also called Phrygian or pavonazzetto: white with purple veins)</td><td>about 2.5 m (Salzenberg gives 2.46 m for the equivalent nave tier)</td><td><span class="k">KNOWN</span> scheme, <span class="l">LIKELY</span> height</td><td>same, with the Salzenberg chapter</td></tr>
+<tr><td>5</td><td>Dividing band</td><td>Rosy cipollino (red and white streaked marble, Paul's "Iasian" with blood-red and white veins)</td><td>about 0.45 m (Salzenberg gives 0.46 m for the yellow nave band in this position)</td><td><span class="k">KNOWN</span> band, <span class="l">LIKELY</span> height</td><td>same</td></tr>
+<tr><td>6</td><td>Second tier of upright slabs</td><td>As tier 4</td><td>about 2 to 2.5 m</td><td><span class="k">KNOWN</span> scheme, <span class="c">CONJECTURE</span> height</td><td>same</td></tr>
+<tr><td>7</td><td>Frieze below the cornice</td><td>Opus sectile (a picture or pattern made of thin cut pieces of coloured stone): scrolls and meanders, dark ground with white, red porphyry and green</td><td>about 0.5 to 0.8 m</td><td><span class="k">KNOWN</span> frieze, <span class="c">CONJECTURE</span> height</td><td>same; over the west doors into the aisles are "wide and rich borders of meanders growing from chalices"</td></tr>
+<tr><td>8</td><td>Cornice</td><td>White Proconnesian, projecting; the cornices served as walkways for the lamplighters elsewhere in the church</td><td>—</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. VIII and XI</td></tr>
+</table></div>
+<p>Bands 1 to 7 add up to roughly 7.5 m, which matches the 7.7 m column height: the marble skin stops about where the vault springs, and mosaic takes over above. <span class="l">LIKELY</span></p>
+
+<h3>Details the modeller needs</h3>
+<div class="wrap"><table>
+<tr><th>Item</th><th>Value</th><th>Mark</th><th>Source and comment</th></tr>
+<tr><td>Slab thickness</td><td>26 to 52 mm (1 to 2 Prussian in)</td><td><span class="k">KNOWN</span></td><td>Salzenberg in <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a></td></tr>
+<tr><td>Slab width</td><td>about 0.9 to 1.5 m for the tall panels</td><td><span class="c">CONJECTURE</span></td><td>Not given. Lethaby notes large panels are "very often of two pieces with matched veining", so a 2.5 m high panel may be two slabs.</td></tr>
+<tr><td>Passages through the piers</td><td>Lined with streaked Proconnesian slabs nearly 4.3 m high (14 ft)</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XI. Useful for the pier faces at each end of the bay.</td></tr>
+<tr><td>Book-matching</td><td>A block is sawn into thin sheets and neighbouring sheets are "opened out side by side" like the pages of a book, so the veins mirror each other across the joint and form symmetrical figures (often read as faces, trees or flames).</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XI; also the <a href="https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/1439/2443/115541">Heidelberg study of the wall design</a>. In Blender: mirror the UVs of every second slab across the vertical joint.</td></tr>
+<tr><td>Framing mouldings</td><td>Panels are separated by narrow "notched fillets" about 40 mm wide (1.5 Prussian in): a small white marble strip cut into a row of square teeth, also called a billet or dentil border. The finest slabs get carved white frames about 0.29 m wide (11 Prussian in).</td><td><span class="k">KNOWN</span></td><td>Salzenberg chapter and Lethaby ch. XI and XII. Search snippets from <a href="https://www.pallasweb.com/deesis/hagia-sophia-inlaid-panels.html">pallasweb</a> describe a "double billet moulding of Proconnesian marble".</td></tr>
+<tr><td>Colour on the mouldings</td><td>The teeth of the notched fillet were probably gilded, with a red ground in the recesses</td><td><span class="l">LIKELY</span></td><td>Lethaby ch. XII: Salzenberg saw red colouring, "probably the preparation for the gold". By 1150 show it mostly worn away.</td></tr>
+<tr><td>Fixing</td><td>Slabs stand upright on the skirting and are held by metal cramps (small hooked clamps) that notch into the slab edge and are built into the wall before the next slab goes up, with a backing of lime mortar or a dark brown resin.</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XI (citing Middleton) and the Salzenberg chapter, which says "iron [? bronze] clamps". The metal is uncertain.</td></tr>
+<tr><td>Opus sectile build-up</td><td>Stone pieces about 6.5 mm thick, laid face down in a mould and backed with about 20 mm of resin mixed with crushed stone and brick, then fixed as a panel</td><td><span class="k">KNOWN</span></td><td>Salzenberg in <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a></td></tr>
+<tr><td>Other marbles named for the church</td><td>Porphyry (purple, Egypt), Carystian (green cipollino), Laconian (bright green), Lydian (pale yellow with red), Libyan or Moorish (golden, i.e. giallo antico), Celtic (black with white), onyx or alabaster (pale honey)</td><td><span class="k">KNOWN</span></td><td><a href="https://projects.mcah.columbia.edu/medieval-architecture/htm/or/ma_or_gloss_essay_paul.htm">Paul the Silentiary</a>. Use these in small amounts in the frieze and in framed feature panels, not as whole tiers. Porphyry in the aisle bay itself is <span class="c">CONJECTURE</span>.</td></tr>
+<tr><td>Sunk crosses</td><td>Small crosses about 0.15 m high are cut into the green nave columns about 1.8 m above the floor</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. V. A cheap, authentic detail.</td></tr>
+</table></div>
+
+<h2 id="s3">4. Floor</h2>
+<div class="wrap"><table>
+<tr><th>Item</th><th>Value</th><th>Mark</th><th>Source and comment</th></tr>
+<tr><td>Material</td><td>Proconnesian marble: whitish grey with dark blue-grey stripes</td><td><span class="k">KNOWN</span></td><td><a href="https://projects.mcah.columbia.edu/medieval-architecture/htm/or/ma_or_gloss_essay_paul.htm">Paul the Silentiary</a>; Salzenberg and Lethaby ch. V in <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a></td></tr>
+<tr><td>Slab size</td><td>about 1.2 by 3.05 m (4 by 10 English ft)</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. V. A search snippet from pallasweb gives 6 ft (1.8 m) panels; sizes clearly vary, so randomise length between about 1.8 and 3.2 m.</td></tr>
+<tr><td>Layout</td><td>Long slabs laid side by side and book-matched so the stripes run on from slab to slab like waves. Byzantine and later visitors compared the floor to a frozen or stormy sea.</td><td><span class="k">KNOWN</span></td><td><a href="https://research-portal.st-andrews.ac.uk/en/publications/walking-on-water-cosmic-floors-in-antiquity-and-the-middle-ages/">Barry, "Walking on Water" (Art Bulletin 2007), abstract</a>; <a href="https://en.wikipedia.org/wiki/Hagia_Sophia">Wikipedia, Floor section</a></td></tr>
+<tr><td>Direction of the slabs in the aisle</td><td>Long side running east to west, veins running along the length</td><td><span class="c">CONJECTURE</span></td><td>Not stated for the aisles. Check photographs in <a href="https://commons.wikimedia.org/wiki/Category:Floors_of_Hagia_Sophia">Commons, Floors of Hagia Sophia</a>.</td></tr>
+<tr><td>Green "rivers"</td><td>Strips of verde antico about 0.6 m wide (2 ft) cross the floor from north to south. Byzantine writers call them four rivers "flowing into a sea".</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. V and ch. VII (the anonymous Byzantine account). They cross the nave; whether a strip continues through the central aisle bay is <span class="c">CONJECTURE</span>. If one is included, run it straight across the bay in line with a nave band.</td></tr>
+<tr><td>Black-and-white stone</td><td>"Bosporus stone", black with white streaks, is also named for the pavement</td><td><span class="k">KNOWN</span></td><td>Paul the Silentiary; Lethaby ch. XI thinks it is local limestone. Good for a few repair slabs or thresholds.</td></tr>
+<tr><td>Date of the floor</td><td>6th century. It was laid last, after the walls were sheeted and the vaults set with mosaic.</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XI; Wikipedia</td></tr>
+<tr><td>Wear seen today</td><td>The floor is described as having suffered "wear and tear throughout the centuries"; slabs are cracked in places.</td><td><span class="k">KNOWN</span></td><td><a href="https://hyperallergic.com/746015/hagia-sophias-marble-floors-suffer-tremendous-damage/">Hyperallergic, 2022</a>. A news report, not a survey. I found no measured survey of undulation.</td></tr>
+</table></div>
+
+<h2 id="s4">5. Columns, capitals, collars and bases</h2>
+<div class="wrap"><table>
+<tr><th>Item</th><th>Value</th><th>Mark</th><th>Source and comment</th></tr>
+<tr><td>Shaft stone, nave and aisle columns</td><td>Verde antico (Thessalian green), each shaft one piece (a monolith)</td><td><span class="k">KNOWN</span></td><td><a href="https://projects.mcah.columbia.edu/medieval-architecture/htm/or/ma_or_gloss_essay_paul.htm">Paul the Silentiary</a>: "glittering jewels of Thessalian marble"</td></tr>
+<tr><td>Nave column, shaft height</td><td>8.00 m (25.5 Prussian ft)</td><td><span class="k">KNOWN</span></td><td>Salzenberg in <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a></td></tr>
+<tr><td>Nave column, whole height</td><td>10.5 m with base and capital (33.5 Prussian ft)</td><td><span class="k">KNOWN</span></td><td>same</td></tr>
+<tr><td>Nave column, diameter at the foot</td><td>about 1.1 m (inner diameter of the base ring 3 ft 7 in Prussian = 1.12 m). Shafts are 7.5 to 8 diameters tall and differ from one another by up to about 0.18 m.</td><td><span class="k">KNOWN</span></td><td>Salzenberg; Lethaby ch. XI; variation from search snippets of <a href="https://www.pallasweb.com/deesis/columns-and-capitals-of-hagia-sophia.html">pallasweb</a> and <a href="https://madainproject.com/hagia_sophia">Madain Project</a></td></tr>
+<tr><td>Nave capital</td><td>1.20 m high, 1.78 m wide at the top (3 ft 10 in and 5 ft 8 in Prussian)</td><td><span class="k">KNOWN</span></td><td>Salzenberg</td></tr>
+<tr><td>Aisle column, whole height</td><td>about 7.7 m</td><td><span class="k">KNOWN</span></td><td>Salzenberg (see section 2)</td></tr>
+<tr><td>Aisle column, diameter</td><td>about 0.8 to 0.9 m</td><td><span class="c">CONJECTURE</span></td><td>Scaled from the nave proportion. Not sourced.</td></tr>
+<tr><td>Capital form</td><td>"A bowl with a tile placed above it": a swelling basket (also called a kettle capital) under a square slab, with small Ionic-style scrolls at the corners. The aisle capitals are "similar to the great order, but simplified and reduced".</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XI</td></tr>
+<tr><td>Capital carving</td><td>White Proconnesian marble. Acanthus and palm leaves cut so deeply behind (undercut) that the leaves read as white lace over black shadow.</td><td><span class="k">KNOWN</span></td><td>Salzenberg chapter and Lethaby ch. VIII, XI</td></tr>
+<tr><td>Monograms</td><td>A round boss in the middle of the front and back of each capital carries a monogram (letters combined into one sign). Four are used: "Justinian" (56 examples), "Basileos" (of the emperor, 55), "Theodoras" (12) and "Augoustas" (of the empress, 12). They occur on the nave capitals and "the capitals of the lower side aisles".</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XII, section 4. Photographs: <a href="https://mcid.mcah.columbia.edu/image/1213_istanbul2003_hagiasophia_img_110">Columbia MCID</a>; <a href="https://commons.wikimedia.org/wiki/Category:Capitals_in_Hagia_Sophia">Commons, Capitals in Hagia Sophia</a> (94 files)</td></tr>
+<tr><td>Gilding on capitals</td><td>Paul describes the capitals as gilded ("like locks of golden hair")</td><td><span class="k">KNOWN</span></td><td>Paul the Silentiary. For 1150 show traces of gold in the hollows only. <span class="l">LIKELY</span></td></tr>
+<tr><td>Bronze collar under the capital</td><td>0.30 m high (11.5 Prussian in), in three mouldings, with a square boss or "lock" facing the nave that repeats the monogram</td><td><span class="k">KNOWN</span></td><td>Salzenberg chapter; Lethaby ch. XII: "certainly of the time of Justinian"</td></tr>
+<tr><td>Bronze collar above the base</td><td>0.235 m high (9 Prussian in), originally gilded; one is signed "of Stephen"</td><td><span class="k">KNOWN</span></td><td>same. The dimensions are for the nave order; reduce by about a quarter for the aisle columns. <span class="c">CONJECTURE</span></td></tr>
+<tr><td>Why the collars exist</td><td>They stop the shaft ends from splitting under load. Extra plain rectangular bronze bands were added on porphyry shafts where cracks had appeared.</td><td><span class="k">KNOWN</span></td><td>Salzenberg chapter. A plain later band on one green shaft would be a believable repair detail.</td></tr>
+<tr><td>Bases</td><td>White Proconnesian, Attic form (two rounded rings with a hollow between) on a square plinth</td><td><span class="k">KNOWN</span></td><td>Salzenberg chapter; Lethaby ch. VIII</td></tr>
+<tr><td>Polish</td><td>High polish on shafts, with hand-height dulling and darker grease marks</td><td><span class="c">CONJECTURE</span></td><td>Art direction.</td></tr>
+</table></div>
+
+<h2 id="s5">6. Vault mosaic</h2>
+<p>The vault surface above the marble is entirely mosaic: small cubes (tesserae) of glass pressed into lime plaster. In the aisles the 6th-century scheme has no figures at all.</p>
+<div class="wrap"><table>
+<tr><th>Item</th><th>Value</th><th>Mark</th><th>Source and comment</th></tr>
+<tr><td>Ground</td><td>Plain gold over the whole vault</td><td><span class="k">KNOWN</span></td><td>Procopius: aisle ceilings "adorned with gold"; Lethaby ch. XII: "The vaulting throughout was covered with a background of gold" (<a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">Lethaby &amp; Swainson</a>)</td></tr>
+<tr><td>Diagonal bands</td><td>A band of ornament runs up each of the four creases of a domed compartment from the corners and merges into a ring at the crown</td><td><span class="k">KNOWN</span></td><td>Salzenberg chapter: "A diagonal band of mosaic starts from each corner, and merges into a central circle."</td></tr>
+<tr><td>Centre of each compartment</td><td>A small circle holding a six-armed cross (the Chi-Rho style monogram of Christ)</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XII, "First Scheme"</td></tr>
+<tr><td>Large crosses</td><td>A jewelled cross about 4 m high (13 ft), with flared, lobed ends, repeated across ground-floor and gallery vaults, alternating with a square panel of ornament</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XII. Use on the barrel vaults and arch faces.</td></tr>
+<tr><td>Small motifs</td><td>Gamma-crosses (hooked crosses), hearts, leaves and crosses set in circles and squares; bands along the edges of the vaults</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XII</td></tr>
+<tr><td>Colours</td><td>Gold ground; pattern mainly red, blue and green; silver cubes were freely used in 6th-century grounds</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XII; silver from <a href="https://digi.ub.uni-heidelberg.de/diglit/whittemore1942bd3/0017">Whittemore 1942</a>. White and black outlines are <span class="l">LIKELY</span>.</td></tr>
+<tr><td>Tessera size</td><td>Gold cubes average 6 mm (a quarter inch)</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XII. The glass body is yellowish, faintly purple or dark green; the gold leaf sits under a glass film "as thick as stout paper".</td></tr>
+<tr><td>Bed</td><td>Lime plaster 25 mm or more thick, with chopped reed as binder</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XII. Where tesserae have fallen, show pale plaster with tessera imprints.</td></tr>
+<tr><td>Setting angle</td><td>Gold tesserae tilted, not flat, so they catch light from below; neighbouring cubes sit at slightly different tilts</td><td><span class="l">LIKELY</span></td><td><a href="https://digi.ub.uni-heidelberg.de/diglit/whittemore1933bd1/0018/text_ocr">Whittemore 1933</a> reports this for the narthex lunettes of Hagia Sophia. No angle is published there. Use a random tilt of 0 to 15 degrees in the normal map as a working value. <span class="c">CONJECTURE</span></td></tr>
+<tr><td>Row spacing</td><td>On vertical walls gold rows are spaced two or three tessera widths apart; vaults are set close</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. XII (for the tympana)</td></tr>
+<tr><td>Figures in the ground-floor south aisle by 1150</td><td>None known in the aisle vaults. The nearest figured mosaics are over doorways: the lunette of the south-west vestibule (Virgin with Justinian and Constantine, 10th century) and the lunette over the Imperial Door in the narthex.</td><td><span class="l">LIKELY</span></td><td><a href="https://smarthistory.org/?p=55066">Smarthistory, Middle Byzantine mosaics in Hagia Sophia</a>; <a href="https://doaks.org/research/publications/books/justinianic-mosaics-of-hagia-sophia-and-their-aftermath">Teteriatnikov, Justinianic Mosaics (Dumbarton Oaks 2017)</a> for the non-figural programme. I could not read the book itself.</td></tr>
+<tr><td>Reference images</td><td>Salzenberg's plate XXIV shows the lower aisle mosaics; Fossati's watercolours are catalogued by Teteriatnikov</td><td><span class="k">KNOWN</span></td><td>Lethaby footnote 377; Dumbarton Oaks page above; <a href="https://commons.wikimedia.org/wiki/Category:Ceiling_of_Hagia_Sophia">Commons, Ceiling of Hagia Sophia</a></td></tr>
+</table></div>
+
+<h2 id="s6">7. Wear after six centuries</h2>
+<p>Dated events are sourced. The visual effects are mostly inferences from how these materials age; they are marked as such.</p>
+<div class="wrap"><table>
+<tr><th>Effect</th><th>Where and how</th><th>Mark</th><th>Basis</th></tr>
+<tr><td>Earthquake history before 1150</td><td>558: first dome fell. 869: a half-dome damaged, repaired under Basil I. 989: the western great arch and part of the dome fell; rebuilt by the Armenian architect Trdat, reopened 994.</td><td><span class="k">KNOWN</span></td><td><a href="https://en.wikipedia.org/wiki/Hagia_Sophia">Wikipedia, Hagia Sophia</a>; <a href="https://en.wikipedia.org/wiki/Trdat_(architect)">Trdat</a></td></tr>
+<tr><td>Earthquake cracks in the bay</td><td>Fine diagonal cracks in the vault mosaic from the corners; one stepped crack through the upper revetment near a pier; a few slabs re-fixed slightly out of plane</td><td><span class="l">LIKELY</span></td><td>The south aisle was not the collapse zone in 989 (that was the west), so keep damage light.</td></tr>
+<tr><td>Structural lean</td><td>The piers and colonnades lean outward from the nave and the gallery floors dip; the lean dates largely from construction and the 6th century</td><td><span class="l">LIKELY</span></td><td>Standard in the structural literature (Mainstone) but not opened here; amount unverified. A tilt of 0.5 to 1 degree on the nave columns is a safe visual value. <span class="c">CONJECTURE</span></td></tr>
+<tr><td>Lamp soot</td><td>Grey-brown veil on the vault, darkest above each lamp position and in the tall dark quadrant vault; gold dulled to bronze-brown there</td><td><span class="l">LIKELY</span></td><td>Oil lamps hung along the aisles for 600 years (see section 8).</td></tr>
+<tr><td>Oil and wax</td><td>Dark oily drip spots on the floor under lamps; pale wax runs on candle stands and at the foot of icons</td><td><span class="l">LIKELY</span></td><td>Inference.</td></tr>
+<tr><td>Cracked and slipped slabs</td><td>Hairline cracks following the veins; one or two slabs dropped 5 to 15 mm, opening a dark joint at the top; a corner lost and filled with mortar</td><td><span class="l">LIKELY</span></td><td>Thin slabs held only at the edges by cramps (section 3).</td></tr>
+<tr><td>Stains from the cramps</td><td>Small streaks below joint lines at cramp positions: orange-brown if the cramps are iron, green if bronze</td><td><span class="l">LIKELY</span></td><td>The source is unsure of the metal ("iron [? bronze] clamps"), so both colours are defensible. Use sparingly.</td></tr>
+<tr><td>Damp under windows</td><td>Dull, whitish bloom and grey runs on the marble below the sills; mosaic losses and bare plaster around the window heads</td><td><span class="l">LIKELY</span></td><td>Water entering through the roof and windows is a documented modern problem (<a href="https://en.wikipedia.org/wiki/Hagia_Sophia">Wikipedia</a>, citing the World Monuments Fund).</td></tr>
+<tr><td>Missing tesserae</td><td>Scattered single losses everywhere; palm-sized patches along cracks; gold leaf flaked from some cubes leaving dull glass ("the field is left pitted")</td><td><span class="k">KNOWN</span> for flaking</td><td><a href="https://digi.ub.uni-heidelberg.de/diglit/whittemore1933bd1/0018/text_ocr">Whittemore 1933</a></td></tr>
+<tr><td>Mosaic repairs</td><td>Patches reset with slightly larger, differently tilted cubes, or simply painted plaster</td><td><span class="l">LIKELY</span></td><td><a href="https://medievalmosaics.com/mosaics/4">medievalmosaics.com</a> notes restorations differ in tessera size and setting.</td></tr>
+<tr><td>Polished paths</td><td>A smoother, slightly hollowed track along the aisle between the doors and beside the colonnade; matt, scratched stone elsewhere; rounded slab edges at joints</td><td><span class="l">LIKELY</span></td><td>Centuries of foot traffic are noted in general terms (<a href="https://hyperallergic.com/746015/hagia-sophias-marble-floors-suffer-tremendous-damage/">Hyperallergic</a>).</td></tr>
+<tr><td>Floor undulation and repairs</td><td>Gentle waves of 10 to 30 mm over several metres; a few cracked slabs; two or three replacement slabs in a greyer or blacker stone</td><td><span class="c">CONJECTURE</span></td><td>No measured survey found.</td></tr>
+<tr><td>Bronze</td><td>Collars dark brown with green in the recesses, gold surviving only in the hollows; bright rubbed metal at hand height</td><td><span class="l">LIKELY</span></td><td>Gilding is recorded on the east porphyry collars (Lethaby ch. XII).</td></tr>
+<tr><td>Devotional wear</td><td>In the north aisle a pier is cased in bronze to about 1.5 m, worn by pilgrims' hands (the "sweating column")</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. VI. Not in this bay, but it shows the kind of touch wear to add near icons.</td></tr>
+<tr><td>Graffiti</td><td>Small scratched crosses and names on parapets and columns</td><td><span class="l">LIKELY</span></td><td>Runic and other graffiti are documented in the galleries (<a href="https://commons.wikimedia.org/wiki/Category:Runic_inscriptions_in_Hagia_Sophia">Commons</a>).</td></tr>
+</table></div>
+
+<h2 id="s7">8. Furnishings and life in an aisle, 1150</h2>
+<div class="wrap"><table>
+<tr><th>Item</th><th>What to build</th><th>Mark</th><th>Source and comment</th></tr>
+<tr><td>Single hanging lamps</td><td>One lamp per interval along the whole aisle, hung on twisted chains at varying heights: a silver pan holding a glass cup of oil</td><td><span class="k">KNOWN</span> for 563</td><td><a href="https://projects.mcah.columbia.edu/medieval-architecture/htm/or/ma_or_gloss_essay_paul.htm">Paul the Silentiary</a>. Still plausible in 1150. <span class="l">LIKELY</span></td></tr>
+<tr><td>Polykandela</td><td>A polykandelon is a flat pierced metal disc or cross hung from three chains, with round holes that each hold a small glass oil lamp. Robert de Clari (1204) counted about one hundred in the church, each with 25 lamps or more.</td><td><span class="k">KNOWN</span></td><td>Lethaby ch. VI; museum examples: <a href="https://art.thewalters.org/detail/21719//">Walters Art Museum</a> (disc for seven lamps), <a href="https://www.metmuseum.org/art/collection/search/473292">Metropolitan Museum</a>. Large church pieces of 0.6 to 1.2 m across are <span class="l">LIKELY</span>.</td></tr>
+<tr><td>Lamp height</td><td>Lowest lamps about 3 m above the floor, hung from the iron tie bars or from hooks in the vault</td><td><span class="c">CONJECTURE</span></td><td>The tie bars are the obvious hanging points.</td></tr>
+<tr><td>Floor lamps</td><td>Lamps on two-pronged iron stands</td><td><span class="k">KNOWN</span> for 563</td><td>Paul the Silentiary</td></tr>
+<tr><td>Icons on stands</td><td>A painted wooden panel, about 0.6 by 0.9 m, on a wooden or marble stand (proskynetarion), with a lamp hanging in front and a candle stand beside it</td><td><span class="l">LIKELY</span></td><td>Lamps were used "for the display of icons and relics" (<a href="https://www.metmuseum.org/art/collection/search/468700">Metropolitan Museum</a>). Specific icons in this bay are not recorded.</td></tr>
+<tr><td>Curtains and hangings</td><td>Silk or wool curtains on rods between columns or across recesses</td><td><span class="l">LIKELY</span></td><td>Lethaby ch. V thought the metatorion was "portions of the side-aisles screened off by curtains".</td></tr>
+<tr><td>Emperor's enclosure (metatorion)</td><td>A walled or screened space in the south aisle where the emperor sat on a throne to hear the readings; a small door led from it toward the Holy Well, outside the south-east corner</td><td><span class="k">KNOWN</span> in the south aisle; <span class="l">LIKELY</span> at its east end</td><td>Paul the Silentiary; Lethaby ch. V. It is not in the central bay, but its screen wall may close the east end of the view. Appearance in 1150 is <span class="c">CONJECTURE</span>: a waist-high marble parapet with posts and a curtain above.</td></tr>
+<tr><td>Seating</td><td>No fixed pews. The congregation stood. The aisles were circulation and standing space.</td><td><span class="l">LIKELY</span></td><td>General Byzantine practice; not checked against a source here.</td></tr>
+<tr><td>People</td><td>Lamplighters with ladders and oil jars, clergy passing to the sanctuary, pilgrims at icons</td><td><span class="c">CONJECTURE</span></td><td>Lamplighters are attested by the cornice walkways "used by the lamp-lighter" (Salzenberg chapter).</td></tr>
+</table></div>
+
+<h2 id="s8">9. Free textures (all CC0, direct download, no login)</h2>
+<p>Licences: <a href="https://polyhaven.com/license">Poly Haven licence (CC0)</a>; <a href="https://docs.ambientcg.com/license/">ambientCG licence (CC0)</a>. Asset names were confirmed to exist in each site's catalogue on the date above. Colour matches rest on catalogue tags only. No scanned texture is a true match for verde antico, pavonazzetto, porphyry or gold mosaic: plan to tint or build those procedurally.</p>
+<div class="wrap"><table>
+<tr><th>Surface</th><th>Candidate set</th><th>URL</th><th>Comment</th></tr>
+<tr><td>Proconnesian, wall slabs</td><td>ambientCG Marble012 (white, grey veined, polished)</td><td><a href="https://ambientcg.com/view?id=Marble012">ambientcg.com/view?id=Marble012</a></td><td>Stretch veins into long parallel stripes</td></tr>
+<tr><td>Proconnesian, wall slabs</td><td>ambientCG Marble003 (white-grey)</td><td><a href="https://ambientcg.com/view?id=Marble003">ambientcg.com/view?id=Marble003</a></td><td>Alternative</td></tr>
+<tr><td>Proconnesian, worn floor</td><td>ambientCG Marble010 (light grey, rough)</td><td><a href="https://ambientcg.com/view?id=Marble010">ambientcg.com/view?id=Marble010</a></td><td>Matt, for the unpolished parts of the floor</td></tr>
+<tr><td>Proconnesian, general</td><td>Poly Haven Marble 01</td><td><a href="https://polyhaven.com/a/marble_01">polyhaven.com/a/marble_01</a></td><td>Tagged as smooth marble tiles; hide the tile joints</td></tr>
+<tr><td>Verde antico</td><td>ambientCG Marble009 (dark, green, black)</td><td><a href="https://ambientcg.com/view?id=Marble009">ambientcg.com/view?id=Marble009</a></td><td>Closest tag match; add pale angular fragments procedurally</td></tr>
+<tr><td>Pavonazzetto (Synnadan)</td><td>ambientCG Marble021 (bright white) or Marble005</td><td><a href="https://ambientcg.com/view?id=Marble021">Marble021</a>, <a href="https://ambientcg.com/view?id=Marble005">Marble005</a></td><td>No real match: add purple veins with a noise mask</td></tr>
+<tr><td>Rosy cipollino (Iasian)</td><td>ambientCG Onyx010 (red)</td><td><a href="https://ambientcg.com/view?id=Onyx010">ambientcg.com/view?id=Onyx010</a></td><td>Tag match only; may need white streaks added</td></tr>
+<tr><td>Giallo antico (yellow band)</td><td>ambientCG Marble026 (beige-yellow)</td><td><a href="https://ambientcg.com/view?id=Marble026">ambientcg.com/view?id=Marble026</a></td><td>Warm the hue</td></tr>
+<tr><td>Onyx or alabaster</td><td>ambientCG Onyx007 (honey, orange, yellow)</td><td><a href="https://ambientcg.com/view?id=Onyx007">ambientcg.com/view?id=Onyx007</a></td><td>15 onyx sets exist (Onyx001 to Onyx015)</td></tr>
+<tr><td>Porphyry</td><td>ambientCG Granite001A to Granite007B, tinted purple</td><td><a href="https://ambientcg.com/view?id=Granite001A">ambientcg.com/view?id=Granite001A</a></td><td>Colours of these sets not checked; porphyry is a fine speckle, so a tinted granite is the usual stand-in</td></tr>
+<tr><td>Black Bosporus stone</td><td>ambientCG Marble002 or Marble013 (black)</td><td><a href="https://ambientcg.com/view?id=Marble002">Marble002</a>, <a href="https://ambientcg.com/view?id=Marble013">Marble013</a></td><td>For repair slabs and sectile ground</td></tr>
+<tr><td>Brick (where revetment is lost)</td><td>Poly Haven Church Bricks 03; Medieval Red Brick</td><td><a href="https://polyhaven.com/a/church_bricks_03">church_bricks_03</a>, <a href="https://polyhaven.com/a/medieval_red_brick">medieval_red_brick</a></td><td>Byzantine brick is thin with mortar joints nearly as thick as the brick (<span class="l">LIKELY</span>, not sourced here): squash the texture vertically</td></tr>
+<tr><td>Brick, alternative</td><td>ambientCG Bricks003, Bricks023 (old, red)</td><td><a href="https://ambientcg.com/view?id=Bricks003">Bricks003</a>, <a href="https://ambientcg.com/view?id=Bricks023">Bricks023</a></td><td></td></tr>
+<tr><td>Plaster (mosaic bed, patches)</td><td>Poly Haven Worn Cracked Plaster; Damaged Plaster</td><td><a href="https://polyhaven.com/a/worn_cracked_plaster">worn_cracked_plaster</a>, <a href="https://polyhaven.com/a/damaged_plaster">damaged_plaster</a></td><td>The second shows brick through plaster</td></tr>
+<tr><td>Plaster, alternative</td><td>ambientCG Plaster007 (old, broken); PaintedPlaster016</td><td><a href="https://ambientcg.com/view?id=Plaster007">Plaster007</a>, <a href="https://ambientcg.com/view?id=PaintedPlaster016">PaintedPlaster016</a></td><td></td></tr>
+<tr><td>Bronze (collars, lamps)</td><td>ambientCG Metal017 (old dark bronze, scratched); Metal013; Metal015</td><td><a href="https://ambientcg.com/view?id=Metal017">Metal017</a>, <a href="https://ambientcg.com/view?id=Metal013">Metal013</a>, <a href="https://ambientcg.com/view?id=Metal015">Metal015</a></td><td></td></tr>
+<tr><td>Gold (worn gilding)</td><td>ambientCG Metal048C (rough, impure gold); Metal042B (dirty gold)</td><td><a href="https://ambientcg.com/view?id=Metal048C">Metal048C</a>, <a href="https://ambientcg.com/view?id=Metal042B">Metal042B</a></td><td>Base for the gold tesserae shader</td></tr>
+<tr><td>Iron tie bars</td><td>Poly Haven Rust Coarse 01; ambientCG Rust004</td><td><a href="https://polyhaven.com/a/rust_coarse_01">rust_coarse_01</a>, <a href="https://ambientcg.com/view?id=Rust004">Rust004</a></td><td>Darken; hand-forged bars are black-brown, not orange</td></tr>
+<tr><td>Lead (window cames, roof)</td><td>None named "lead" on either site. Use ambientCG Metal013 desaturated to dull grey.</td><td><a href="https://ambientcg.com/view?id=Metal013">Metal013</a></td><td>Substitute, flagged</td></tr>
+<tr><td>Timber beams</td><td>Poly Haven Medieval Wood; Weathered Brown Planks</td><td><a href="https://polyhaven.com/a/medieval_wood">medieval_wood</a>, <a href="https://polyhaven.com/a/weathered_brown_planks">weathered_brown_planks</a></td><td></td></tr>
+<tr><td>Mosaic relief</td><td>ambientCG Tiles019 (tiny mosaic tiles); Poly Haven Marble Mosaic Tiles</td><td><a href="https://ambientcg.com/view?id=Tiles019">Tiles019</a>, <a href="https://polyhaven.com/a/marble_mosaic_tiles">marble_mosaic_tiles</a></td><td>Use only the normal and height maps for the tessera grid; colour comes from the painted pattern. A procedural 6 mm grid is better.</td></tr>
+<tr><td>Hangings</td><td>Poly Haven Crepe Satin (gold silk)</td><td><a href="https://polyhaven.com/a/crepe_satin">polyhaven.com/a/crepe_satin</a></td><td></td></tr>
+<tr><td>Leak and damp streaks (overlay)</td><td>ambientCG Leaking decals: Leaking001 to Leaking011, Leaking012A to Leaking019C</td><td><a href="https://ambientcg.com/view?id=Leaking012A">ambientcg.com/view?id=Leaking012A</a></td><td>Transparent decals; place under windows and cramps; tint orange for rust runs</td></tr>
+<tr><td>Dirt, smears, scratches (overlay)</td><td>ambientCG SurfaceImperfections001 to 013; Smear001 to 008; Scratches001 to 005</td><td><a href="https://ambientcg.com/view?id=SurfaceImperfections001">SurfaceImperfections001</a>, <a href="https://ambientcg.com/view?id=Smear001">Smear001</a>, <a href="https://ambientcg.com/view?id=Scratches001">Scratches001</a></td><td>Feed into roughness to break up the shine: this is the main cure for the "shiny polygons" look</td></tr>
+<tr><td>Soot</td><td>No dedicated CC0 soot set found on either site</td><td>—</td><td>Build procedurally: a dark, rough gradient driven by height and distance from each lamp</td></tr>
+</table></div>
+
+<h2 id="s9">10. Free placeholder models</h2>
+<div class="wrap"><table>
+<tr><th>Use</th><th>Model</th><th>URL</th><th>Licence</th><th>Direct download without login?</th><th>Comment</th></tr>
+<tr><td>Standing figure or statue</td><td>Poly Haven "Gothic Statue": robed, veiled, crowned figure on a base, about 1.7 m tall, about 27,700 polygons</td><td><a href="https://polyhaven.com/a/gothic_statue">polyhaven.com/a/gothic_statue</a></td><td>CC0</td><td>Yes</td><td>Western Gothic in style and mossy, but the best robed standing figure available. Verified in the catalogue.</td></tr>
+<tr><td>Bust or head</td><td>Poly Haven "Marble Bust 01", about 0.5 m tall, about 17,500 polygons</td><td><a href="https://polyhaven.com/a/marble_bust_01">polyhaven.com/a/marble_bust_01</a></td><td>CC0</td><td>Yes</td><td>Renaissance style; placeholder only</td></tr>
+<tr><td>Standing figure, alternative</td><td>Smithsonian Open Access 3D, for example "Model of the Greek Slave" (standing marble figure)</td><td><a href="https://3d.si.edu/object/3d/model-greek-slave:8edffe56-c358-4c3a-a61f-019f615ccef0">3d.si.edu, Greek Slave</a>; browse <a href="https://3d.si.edu/cc0">3d.si.edu/cc0</a></td><td>CC0 (stated in the record)</td><td>Believed yes; not tested</td><td>A 19th-century nude, so only a scale stand-in</td></tr>
+<tr><td>Classical statues</td><td>Three D Scans (Oliver Laric): museum scans released without copyright restrictions; mirrored on GitHub</td><td><a href="https://github.com/keijiro/ThreeDScans">github.com/keijiro/ThreeDScans</a>; <a href="https://www.cgchannel.com/2024/08/download-25-free-3d-models-of-classical-sculptures">CG Channel note on a cleaned-up set of 25</a></td><td>Reported as free of restrictions; confirm on the site</td><td>Reported yes; not tested</td><td>High polygon counts; decimate before use</td></tr>
+<tr><td>Statues, large library</td><td>Scan the World (MyMiniFactory)</td><td><a href="https://mymodernmet.com/free-3d-models-scan-the-world/">overview article</a></td><td>Varies per object; many are non-commercial. Check each.</td><td>No: an account is needed</td><td>No specific object verified</td></tr>
+<tr><td>Icon on a stand</td><td>Poly Haven "Standing Picture Frame 02": worn wooden frame, about 0.27 m tall (scale up three times)</td><td><a href="https://polyhaven.com/a/standing_picture_frame_02">polyhaven.com/a/standing_picture_frame_02</a></td><td>CC0</td><td>Yes</td><td>No CC0 Byzantine icon stand was found. A procedural box stand with a sloped top is quicker.</td></tr>
+<tr><td>Hanging lamp</td><td>Poly Haven "Brass Diya Lantern": hanging brass oil lamp, about 12,700 polygons</td><td><a href="https://polyhaven.com/a/brass_diya_lantern">polyhaven.com/a/brass_diya_lantern</a></td><td>CC0</td><td>Yes</td><td>Indian, but a hanging brass oil lamp on chains reads correctly at a distance</td></tr>
+<tr><td>Hanging multi-light fitting</td><td>Poly Haven "Lantern Chandelier 01" (about 6,000 polygons); "Chandelier 01"</td><td><a href="https://polyhaven.com/a/lantern_chandelier_01">lantern_chandelier_01</a>, <a href="https://polyhaven.com/a/Chandelier_01">Chandelier_01</a></td><td>CC0</td><td>Yes</td><td>Victorian in style. A polykandelon is a flat pierced disc on three chains and is easy to generate procedurally; prefer that.</td></tr>
+<tr><td>Candle stands</td><td>Poly Haven "Brass Candleholders" (about 41,900 polygons); "Wooden Candlestick" (about 3,300)</td><td><a href="https://polyhaven.com/a/brass_candleholders">brass_candleholders</a>, <a href="https://polyhaven.com/a/wooden_candlestick">wooden_candlestick</a></td><td>CC0</td><td>Yes</td><td>The brass set is heavy; decimate</td></tr>
+<tr><td>Sketchfab in general</td><td>Search with the "Downloadable" filter and licence CC0 or CC BY</td><td><a href="https://sketchfab.com/blogs/community/sketchfab-launches-public-domain-dedication-for-3d-cultural-heritage">Sketchfab CC0 announcement</a></td><td>Per model</td><td>No: a free account is needed to download</td><td>No specific Byzantine lamp or icon stand was verified there</td></tr>
+</table></div>
+
+<h2 id="s10">11. Suggested build parameters</h2>
+<p>These collect the numbers above into one working set. Rows marked as guesses should be exposed as script parameters so they can be corrected after checking a measured plan.</p>
+<div class="wrap"><table>
+<tr><th>Parameter</th><th>Working value</th><th>Mark</th></tr>
+<tr><td>Bay length, east to west</td><td>21.9 m</td><td><span class="k">KNOWN</span></td></tr>
+<tr><td>Bay depth, colonnade axis to inner face of outer wall</td><td>17.0 m</td><td><span class="c">CONJECTURE</span></td></tr>
+<tr><td>Nave colonnade</td><td>4 columns, 5 equal arches, column axes about 4.4 m apart; whole column 10.5 m; shaft 8.0 m; foot diameter 1.1 m</td><td><span class="k">KNOWN</span> heights, <span class="l">LIKELY</span> spacing</td></tr>
+<tr><td>Aisle columns</td><td>4 columns, whole height 7.7 m, diameter 0.85 m, set as a rectangle about 3.4 m (east to west) by 9.3 m (north to south) centred in the bay</td><td><span class="k">KNOWN</span> height, <span class="c">CONJECTURE</span> placing</td></tr>
+<tr><td>Domed compartments</td><td>2, each about 9.26 m square in plan, springing at 7.7 m, crown at 12.4 m</td><td><span class="l">LIKELY</span></td></tr>
+<tr><td>Middle barrel vault</td><td>about 3.4 m wide, axis north to south, crown near 11 to 12 m</td><td><span class="c">CONJECTURE</span></td></tr>
+<tr><td>Strip beside the nave</td><td>Stilted quarter vault rising from 7.7 m at the aisle columns to above the 10.5 m nave columns</td><td><span class="k">KNOWN</span> form</td></tr>
+<tr><td>Strip beside the outer wall</td><td>Barrel vault next to the windows</td><td><span class="k">KNOWN</span> form</td></tr>
+<tr><td>Outer wall</td><td>1.10 m thick; marble to 7.5 m; mosaic above</td><td><span class="k">KNOWN</span> thickness</td></tr>
+<tr><td>Windows</td><td>2 mullioned windows, each about 4 m wide, 3 lights, sill at 5 m (interrupting the upper marble tier), marble lattice with 0.2 m panes</td><td><span class="c">CONJECTURE</span></td></tr>
+<tr><td>Iron ties</td><td>0.10 m square bars at 7.7 m, from the outer wall across each arch to the nave columns; one vertical hanger per long span</td><td><span class="k">KNOWN</span></td></tr>
+<tr><td>Floor slabs</td><td>1.2 m by 1.8 to 3.2 m, long side east to west, book-matched in pairs; optional 0.6 m green strip north to south</td><td><span class="k">KNOWN</span> size, <span class="c">CONJECTURE</span> direction</td></tr>
+<tr><td>Bronze collars</td><td>0.30 m under capitals, 0.235 m above bases (nave order)</td><td><span class="k">KNOWN</span></td></tr>
+<tr><td>Tesserae</td><td>6 mm cubes; do not model them: use a tiling normal map with random tilt</td><td><span class="k">KNOWN</span> size</td></tr>
+</table></div>
+<div class="note">
+<p><strong>Keeping it light on the graphics card.</strong> Model slabs as flat quads with bevelled edges and 2 to 4 mm dark joints, not as separate thick solids. Put veining, book-matching, cramp stains and soot into shaders and masks. Carve one capital at high detail, bake it to a normal map, and instance it. Instance the lamps.</p>
+</div>
+
+<h2 id="s11">12. Sources</h2>
+<ul>
+<li>W. R. Lethaby and H. Swainson, <em>The Church of Sancta Sophia, Constantinople</em> (1894), Project Gutenberg: <a href="https://www.gutenberg.org/cache/epub/66302/pg66302-images.html">gutenberg.org/cache/epub/66302/pg66302-images.html</a>. Contains translations of Procopius, Paul the Silentiary and later visitors, and a summary of Salzenberg's 1854 survey. Main source for all measured values. It is a 19th-century book; modern surveys may differ by a few centimetres.</li>
+<li>Paul the Silentiary, <em>Description of Hagia Sophia</em> (AD 563), annotated extracts, Columbia University: <a href="https://projects.mcah.columbia.edu/medieval-architecture/htm/or/ma_or_gloss_essay_paul.htm">projects.mcah.columbia.edu</a></li>
+<li>Fabio Barry, "Walking on Water: Cosmic Floors in Antiquity and the Middle Ages", <em>Art Bulletin</em> 89 (2007), abstract: <a href="https://research-portal.st-andrews.ac.uk/en/publications/walking-on-water-cosmic-floors-in-antiquity-and-the-middle-ages/">research-portal.st-andrews.ac.uk</a></li>
+<li>Natalia Teteriatnikov, <em>Justinianic Mosaics of Hagia Sophia and Their Aftermath</em> (Dumbarton Oaks, 2017), publisher's page: <a href="https://doaks.org/research/publications/books/justinianic-mosaics-of-hagia-sophia-and-their-aftermath">doaks.org</a> (book not read)</li>
+<li>Thomas Whittemore, <em>The Mosaics of St. Sophia at Istanbul</em>, reports of 1933 and 1942, Heidelberg University Library: <a href="https://digi.ub.uni-heidelberg.de/diglit/whittemore1933bd1/0018/text_ocr">1933</a>, <a href="https://digi.ub.uni-heidelberg.de/diglit/whittemore1942bd3/0017">1942</a></li>
+<li>Study of the wall design and marble cladding (German), Propylaeum, Heidelberg: <a href="https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/1439/2443/115541">books.ub.uni-heidelberg.de</a></li>
+<li>Smarthistory, "A work in progress: Middle Byzantine mosaics in Hagia Sophia": <a href="https://smarthistory.org/?p=55066">smarthistory.org</a></li>
+<li>The Byzantine Legacy, Hagia Sophia: <a href="https://www.thebyzantinelegacy.com/hagia-sophia">thebyzantinelegacy.com/hagia-sophia</a> (general history; nothing aisle-specific)</li>
+<li>Wikipedia, Hagia Sophia: <a href="https://en.wikipedia.org/wiki/Hagia_Sophia">en.wikipedia.org/wiki/Hagia_Sophia</a> (dates of earthquakes, floor section)</li>
+<li>Sussex University database of Byzantine mosaics: <a href="https://www.sussex.ac.uk/byzantine/mosaic/view/structure/id/1">sussex.ac.uk/byzantine/mosaic</a></li>
+<li>Photographs, Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/Category:Aisles_of_Hagia_Sophia">Aisles</a>, <a href="https://commons.wikimedia.org/wiki/Category:Capitals_in_Hagia_Sophia">Capitals</a>, <a href="https://commons.wikimedia.org/wiki/Category:Columns_in_Hagia_Sophia">Columns</a>, <a href="https://commons.wikimedia.org/wiki/Category:Decorative_stone_slabs_in_Hagia_Sophia">Decorative stone slabs</a>, <a href="https://commons.wikimedia.org/wiki/Category:Ceiling_of_Hagia_Sophia">Ceiling</a>, <a href="https://commons.wikimedia.org/wiki/Category:Floors_of_Hagia_Sophia">Floors</a>. Category names were read from the parent category <a href="https://commons.wikimedia.org/wiki/Category:Interior_of_Hagia_Sophia">Interior of Hagia Sophia</a>; the individual pages were not opened.</li>
+<li>Columbia University, Media Center for Art History, Istanbul documentation (capital and monogram photographs): <a href="https://mcid.mcah.columbia.edu/image/1213_istanbul2003_hagiasophia_img_110">mcid.mcah.columbia.edu</a></li>
+<li>Lamps: <a href="https://art.thewalters.org/detail/21719//">Walters Art Museum, Polycandelon with Glass Lamps</a>; <a href="https://www.metmuseum.org/art/collection/search/473292">Metropolitan Museum, Polycandelon with Crosses</a></li>
+<li>Enthusiast site, search snippets only (site unreachable): <a href="https://www.pallasweb.com/deesis/columns-and-capitals-of-hagia-sophia.html">pallasweb.com, columns and capitals</a>; <a href="https://pallasweb.com/deesis/hagia-sophia-the-marble-revetment-25-images.html">marble revetment</a></li>
+<li>Not available online and therefore not used: R. J. Mainstone, <em>Hagia Sophia: Architecture, Structure and Liturgy of Justinian's Great Church</em> (1988); R. Van Nice, <em>Saint Sophia in Istanbul: An Architectural Survey</em>; C. Mango and E. Hawkins, Dumbarton Oaks Papers reports on the mosaics. These are the books to consult to close the gaps listed in section 1.</li>
+</ul>
+</main>
+</body>
+</html>

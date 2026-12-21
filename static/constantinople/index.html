@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Constantinople · Year 1150</title>
+<meta name="description" content="Constantinople as it stood around 1150, rebuilt street by street in Unreal Engine so you can walk it. Every monument comes with its sources and with the guesses made where the sources stop.">
+<meta property="og:title" content="Constantinople · Year 1150">
+<meta property="og:description" content="Constantinople as it stood around 1150, rebuilt street by street in Unreal Engine so you can walk it. Every monument comes with its sources and with the guesses made where the sources stop.">
+<!-- LinkedIn and X need full addresses and a JPG here. If the site moves, change the three addresses below. -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hsantanna.org/constantinople/">
+<meta property="og:image" content="https://hsantanna.org/constantinople/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The nave of Hagia Sophia in the reconstruction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./mark.svg">
+<script>try{var l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("lang");if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
+  <script type="module" crossorigin src="./assets/index-B26MGlDE.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/style-CL9RSveQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/shell-efzpSKsi.js">
+  <link rel="modulepreload" crossorigin href="./assets/studio-Dlmt6gSw.js">
+  <link rel="modulepreload" crossorigin href="./assets/plates-UitXK18e.js">
+  <link rel="stylesheet" crossorigin href="./assets/style-Bp-fIFeI.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./index.html" aria-label="Constantinople 1150, front page">
+      <svg viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M32 2v8m-3-5h6M16 24Q17 12 32 10Q47 12 48 24M23 24q1-10 9-14 8 4 9 14m-9-14v14M14 25h36m-33 0v7h30v-7m-24 1v6m6-6v6m6-6v6m6-6v6M4 47h56M8 47V36l9-5m39 16V36l-9-5M6 36h11v11m41-11H47v11M27 47v-7a5 5 0 0 1 10 0v7M22 38v5m20-5v5m-30-3v3m40-3v3"/></svg>
+      <span>Constantinople <b>1150</b></span>
+    </a>
+    <nav id="nav" aria-label="Pages"><a href="./index.html" aria-current="page">Home</a><a href="./research.html">Research</a><a href="./play.html">Play</a><a href="https://github.com/hugosantanna/constantinople">GitHub</a></nav>
+    <button class="btn line" id="open3d" type="button">
+      <svg class="mini" id="mini" aria-hidden="true"></svg>
+      <span class="t">3D study</span>
+    </button>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+  <div class="sub"><nav class="wrap sub-in" id="subnav" aria-label="On this page"><a href="#method">Method</a><a href="#atlas">Atlas</a><a href="#roadmap">Roadmap</a><a href="#monuments">Monuments</a><a href="#compare">Comparisons</a><a href="#about">About</a></nav></div>
+</header>
+
+<section id="top" class="hero">
+  <div class="gold">
+    <div class="wrap gold-in">
+      <h1><span class="h1-name">Constantinople</span> <span class="h1-year">1150</span></h1>
+      <a class="wip" href="#roadmap">Work in progress · see the roadmap</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="lede">I’m rebuilding Constantinople as it stood around 1150 in <a href="https://www.unrealengine.com/">Unreal Engine 5</a>, built to be walked street by street and as historically accurate as I can make it.</p>
+        <p class="lede why">Why this city? Ancient Rome and the medieval Roman Empire have been my favourite settings since I was a kid. Constantinople is a remarkable city, not as ancient as, well, ancient Rome, and I’m enough of a history nerd to manage the AI that helps me build it. But I’m sure there are mistakes here and there!</p>
+        <p class="lede why">I’m putting up this website to document my study and my work with <a href="https://learn.chatgpt.com/docs/whats-new/gpt-63-astra">Astra 6.3</a>, and to show what is speculation and what can be reproduced from historical accounts.</p>
+        <div class="actions">
+          <a class="btn gold" href="#atlas">Start with the map</a>
+          <a class="btn line" href="#monuments">Go to the monuments</a>
+          <a class="btn dark" href="./play.html">Play</a>
+        </div>
+      </div>
+      <figure class="plate">
+        <img id="scene" src="./Nave89.webp" alt="Hagia Sophia, the nave" width="1920" height="1080" fetchpriority="high">
+        <video id="scene-film" hidden muted playsinline preload="metadata"></video>
+        <figcaption>
+          <span class="count" id="scene-no" data-keep>01 / 04</span>
+          <span class="cap" id="scene-cap" aria-live="polite" data-keep>The Nave of Hagia Sophia</span>
+          <span class="src" id="scene-kind">Unreal Engine capture</span>
+          <span class="steps">
+            <button class="round" id="scene-prev" type="button" aria-label="Previous view">←</button>
+            <button class="round" id="scene-next" type="button" aria-label="Next view">→</button>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+    <figure class="laid" id="laid" data-keep hidden></figure>
+    <dl class="titleblock">
+      <div><dt>Setting</dt><dd>About 1150, under Manuel I Komnenos</dd></div>
+      <div><dt>Built so far</dt><dd>First Hill, from the Hippodrome to the Mangana shore</dd></div>
+      <div><dt>Latest work</dt><dd>December 2026: a rebuilt Milion, and the palace terraces down to the Boukoleon harbour</dd></div>
+    </dl>
+  </div>
+</section>
+
+<main>
+
+<section id="method" class="sec">
+  <div class="wrap">
+    <header class="sec-head">
+      <div>
+        <h2>Building from history</h2>
+        <p>The sources are old, often five hundred years or more before the target date. A poem from the 500s, for instance, tells me what a column was made of. But what about six hundred years later? So nothing goes into the city without going through these three steps:</p>
+      </div>
+    </header>
+    <div class="body">
+      <ol class="steps3">
+        <li><span class="step-no">1</span><h3>Read</h3><p>First I ask an AI agent to collect first-hand accounts, academic papers, figures and schematics. Together we catalogue how old each source is and where the sources disagree.</p></li>
+        <li><span class="step-no">2</span><h3>Build</h3><p>Another agent goes through the catalogue and makes a drawing, which is then used to build the piece in Blender. The finished piece moves into Unreal Engine, where another agent and I, the human, inspect it for discrepancies and bugs.</p></li>
+        <li><span class="step-no">3</span><h3>Walk</h3><p>Finally, I test how walkable the place is: the day and night cycle, how the people in it interact, and whether you can get there and back on foot without getting stuck.</p></li>
+      </ol>
+
+      <figure class="scale">
+        <figcaption><span class="label">Evidence scale</span> One reason I chose 1150 is the amount of written evidence that had built up by then, with the city near its height, half a century before the Fourth Crusade. Hagia Sophia, for instance, has more first-hand descriptions than any other building in it. To make things easier, I sort every feature into one of five grades of evidence. A roof can be something I imagined while the measured plan beneath it is well documented. Both can sit side by side in this reconstruction.</figcaption>
+        <ol>
+          <li><i class="sw a"></i><b>A</b><span>Direct evidence for the feature</span></li>
+          <li><i class="sw b"></i><b>B</b><span>Strong support from several sources</span></li>
+          <li><i class="sw c"></i><b>C</b><span>Inference from a related example</span></li>
+          <li><i class="sw d"></i><b>D</b><span>Artistic choice</span></li>
+          <li><i class="sw e"></i><b>E</b><span>Speculative reconstruction</span></li>
+        </ol>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="atlas" class="sec sea">
+  <div class="wrap">
+    <header class="sec-head">
+      <div>
+        <h2>Where things were</h2>
+        <p>Each district on the map shows what share of its landmarks you can already reach on foot. The six numbered pins are the places that get a dossier further down. Distances are in metres from the dome of Hagia Sophia, the fixed point of the whole model.</p>
+      </div>
+    </header>
+    <div class="progress" id="progress">
+      <div class="p-map">
+        <div class="p-top">
+          <div class="switch" role="group" aria-label="Map scale">
+            <button id="p-hill" type="button" aria-pressed="true">First Hill</button>
+            <button id="p-city" type="button" aria-pressed="false">Wider city</button>
+          </div>
+          <p class="fine">Hover or tap a district to see its count. Click to pin it, press Esc to clear. Zoom with + and −, then drag to move.</p>
+        </div>
+        <div class="p-stage" id="p-stage"></div>
+        <p class="map-key" id="map-key" data-keep></p>
+        <p class="fine p-credit">Relief SRTM / Mapzen. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Coordinates from <a href="https://www.wikidata.org/wiki/Wikidata:Licensing">Wikidata</a> (CC0). District shapes group related sites for the project and are not medieval boundaries.</p>
+      </div>
+      <div class="p-side">
+        <div id="p-list"></div>
+        <div id="p-detail" aria-live="polite"></div>
+      </div>
+      <div class="p-about">
+        <div>
+          <p class="label">Landmark milestones</p>
+          <p id="p-measure" data-keep></p>
+          <p>This counts one milestone only: whether a named site can be reached on foot. It is not a share of the game, of the mapped land or of historical accuracy. The wider city already includes the First Hill sites, so the two totals must not be added.</p>
+        </div>
+        <dl id="p-states" data-keep></dl>
+      </div>
+    </div>
+    <p class="dossier-links" id="dossier-links" data-keep></p>
+  </div>
+</section>
+
+<section id="roadmap" class="sec">
+  <div class="wrap">
+    <header class="sec-head">
+      <div>
+        <h2>Work in progress</h2>
+        <p>I build one district at a time, and this page grows as I go. Below are the landmarks on my list, then what comes next. Nothing counts as done until I’ve walked it myself in a tested build.</p>
+      </div>
+    </header>
+    <div class="body">
+      <div class="inventory" id="inventory">
+        <header>
+          <h3>Landmarks</h3>
+          <p>Here is a searchable list of the landmarks I researched, with my degree of confidence about where each one stood.</p>
+        </header>
+        <p class="spots-line" id="spots" data-keep></p>
+        <div class="statekey" id="inv-states" role="group" aria-label="Show places in state"></div>
+        <div class="finder">
+          <div><label class="label" for="inv-search">Search</label><input id="inv-search" type="search" autocomplete="off"></div>
+          <div><label class="label" for="inv-district">District</label><select id="inv-district"><option value="">All districts</option></select></div>
+          <div><label class="label" for="inv-kind">Kind</label><select id="inv-kind"><option value="">All kinds</option></select></div>
+          <span id="inv-count" class="total" aria-live="polite"></span>
+        </div>
+        <div id="inv-list" class="cat-list"></div>
+        <button id="inv-more" class="btn dark" type="button" hidden>Show 20 more</button>
+        <details id="inv-context" class="inv-context"><summary data-keep></summary><ul></ul></details>
+      </div>
+
+      <h3 class="road-title">What comes next</h3>
+      <div class="roadmap" id="roadmap-list"></div>
+      <p class="fine" id="roadmap-date" data-keep></p>
+    </div>
+  </div>
+</section>
+
+<section id="monuments" class="sec">
+  <div class="wrap">
+    <header class="sec-head">
+      <div>
+        <h2>Monuments</h2>
+        <p>One dossier for each numbered pin on the map. Every picture was taken inside the running game. Under each monument I keep apart what the sources gave me and what I had to decide myself.</p>
+        <p class="dated" id="update"></p>
+      </div>
+    </header>
+    <div id="dossiers"></div>
+    <div id="around" class="around" hidden>
+      <header><p class="label">Beyond the six sites</p><h3>Around the district</h3></header>
+      <div id="around-grid" class="around-grid"></div>
+    </div>
+  </div>
+</section>
+
+<section id="compare" class="sec deep">
+  <div class="wrap">
+    <header class="sec-head">
+      <div>
+        <h2>Source beside reconstruction</h2>
+        <p>First the drawing or photograph I worked from, then the same thing in my model. Where the two disagree, I say so underneath.</p>
+      </div>
+    </header>
+    <div class="body">
+      <div class="tabs" id="tabs" role="group" aria-label="Comparison"></div>
+      <div id="pair"></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="sec ruled">
+  <div class="wrap">
+    <header class="sec-head">
+      <div>
+        <h2>Who is building this</h2>
+      </div>
+    </header>
+    <div class="body about">
+      <div class="people" id="people"></div>
+      <div class="getit">
+        <p class="label">Want to be a collaborator?</p>
+        <p>Check the repo. The whole project is public on GitHub: the code, the build scripts and the guides. Run it, look around, and open an issue or a pull request if you want to help.</p>
+        <p class="getit-links"><a class="btn dark" href="https://github.com/hugosantanna/constantinople">The repository</a><a class="btn line" href="https://github.com/hugosantanna/constantinople/blob/main/DEVELOPMENT.md">How to run it on Windows</a><a class="btn line" href="https://github.com/hugosantanna/constantinople/blob/main/Constantinople1150/Docs/CONTRIBUTING.md">Contributing guide</a></p>
+      </div>
+      <div class="made">
+        <p class="label">How it is made</p>
+        <h3>With a lot of help from machines</h3>
+        <p>I don’t do this by hand alone. I direct AI agents that research, model, photograph and translate, and I decide what stays. The gate image and the paintings inside the church were made with AI image generation. The Portuguese text is a machine translation that has not been fully reviewed yet.</p>
+      </div>
+      <p class="fine about-note">A note on this project: Hagia Sophia stands in Istanbul today and is in use as a mosque. This project aims to reconstruct the city as it stood around 1150. It takes no position on its later history and passes no judgement. It is made solely for historical purposes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="next">
+  <div class="wrap next-in one">
+    <a href="./research.html"><span class="label">Next page</span><strong>The research record</strong><span>The material behind the model: the texts, 74 plates and an 861-entry catalogue from the 1894 study, the graded evidence for each part of the district, the stone library, the research papers and the bibliography.</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand" href="./index.html">
+        <svg viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M32 2v8m-3-5h6M16 24Q17 12 32 10Q47 12 48 24M23 24q1-10 9-14 8 4 9 14m-9-14v14M14 25h36m-33 0v7h30v-7m-24 1v6m6-6v6m6-6v6m6-6v6M4 47h56M8 47V36l9-5m39 16V36l-9-5M6 36h11v11m41-11H47v11M27 47v-7a5 5 0 0 1 10 0v7M22 38v5m20-5v5m-30-3v3m40-3v3"/></svg>
+        <span>Constantinople <b>1150</b></span>
+      </a>
+      <p class="foot-nav"><a href="./index.html">Home</a><a href="./research.html">Research</a><a href="./play.html">Play</a><a href="https://github.com/hugosantanna/constantinople">GitHub</a><a href="#top">Back to the top</a></p>
+    </div>
+    <div>
+      <p class="label">Credits</p>
+      <p>The district and the Unreal Engine captures are by Hugo Sant’Anna and Maurício Mota. The gate image and the church paintings were made with AI image generation. The project uses CC0 materials from <a href="https://polyhaven.com/">Poly Haven</a>.</p>
+      <p>Architectural plates from <a href="https://www.gutenberg.org/ebooks/66302"><cite>The Church of Sancta Sophia, Constantinople</cite></a>, W. R. Lethaby &amp; H. Swainson, 1894, via Project Gutenberg.</p>
+    </div>
+    <div>
+      <p class="label">Photographs</p>
+      <p>Entrance mosaic: <a href="https://commons.wikimedia.org/wiki/File:2._Southwestern_entrance_mosaic,_Hagia_Sophia,_10th_century_CE._Istanbul,_Turkey.jpg">Osama Shukir Muhammed Amin FRCP(Glasg)</a>. North wall: <a href="https://commons.wikimedia.org/wiki/File:Hagia_Sophia_2013-03-17y.jpg">Rabe!</a>. Both <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, converted to WebP.</p>
+      <p class="label">The 3D study</p>
+      <p>A simplified export of the church geometry, rendered with Three.js. You can walk the ground floor of the interior with the arrow keys. Furnishings and some decoration are omitted. <a href="./licenses.txt">Software and typeface licences</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
