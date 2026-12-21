@@ -24,6 +24,11 @@
   weight = 50
 
 [[main]]
+  name = "Istanbul 1150"
+  url = "/constantinople/"
+  weight = 52
+
+[[main]]
   name = "About"
   pageRef = "/about"
   weight = 5
